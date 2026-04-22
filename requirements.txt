@@ -1,0 +1,11 @@
+pandas
+numpy
+requests
+pytrends
+plotly
+scikit-learn
+prophet
+praw
+textblob
+wordcloud
+streamlit
